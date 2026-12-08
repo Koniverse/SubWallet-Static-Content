@@ -10,7 +10,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "ETH",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "coinbase": {
@@ -42,7 +42,7 @@
       "banxa": {
         "network": "ASTR",
         "symbol": "ASTR",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -68,7 +68,7 @@
       "banxa": {
         "network": "AVAX-C",
         "symbol": "AVAX",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -88,7 +88,7 @@
       "banxa": {
         "network": "BSC",
         "symbol": "BNB",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -108,7 +108,7 @@
       "banxa": {
         "network": "TERNOA",
         "symbol": "CAPS",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -140,7 +140,7 @@
       "banxa": {
         "network": "ARB",
         "symbol": "ETH",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -166,7 +166,7 @@
       "banxa": {
         "network": "BASE",
         "symbol": "ETH",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "coinbase": {
@@ -204,7 +204,7 @@
       "banxa": {
         "network": "OPTIMISM",
         "symbol": "ETH",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -230,7 +230,7 @@
       "banxa": {
         "network": "GLMR",
         "symbol": "GLMR",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -256,7 +256,7 @@
       "banxa": {
         "network": "MATIC",
         "symbol": "POL",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -276,7 +276,7 @@
       "banxa": {
         "network": "MOVR",
         "symbol": "MOVR",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -316,7 +316,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "APE",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -330,7 +330,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "BAT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -344,7 +344,7 @@
       "banxa": {
         "network": "BOBA",
         "symbol": "BOBA",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -364,7 +364,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "CHZ",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -378,7 +378,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "COMP",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -392,7 +392,7 @@
       "banxa": {
         "network": "BSC",
         "symbol": "CAKE",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -418,7 +418,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "DAI",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "coinbase": {
@@ -450,7 +450,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "LINK",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -484,7 +484,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "MKR",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -518,7 +518,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "SAND",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -538,7 +538,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "UNI",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -564,7 +564,7 @@
       "banxa": {
         "network": "BSC",
         "symbol": "USDC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -590,7 +590,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "USDC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -616,7 +616,7 @@
       "banxa": {
         "network": "BSC",
         "symbol": "USDT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -642,7 +642,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "USDT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -668,7 +668,7 @@
       "banxa": {
         "network": "MATIC",
         "symbol": "USDT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -688,7 +688,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "VERSE",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -714,7 +714,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "WBTC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -734,7 +734,7 @@
       "banxa": {
         "network": "AZERO",
         "symbol": "AZERO",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -774,7 +774,7 @@
       "banxa": {
         "network": "ARB",
         "symbol": "USDC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -800,7 +800,7 @@
       "banxa": {
         "network": "MATIC",
         "symbol": "USDC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -820,7 +820,7 @@
       "banxa": {
         "network": "BNC",
         "symbol": "BNC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -854,7 +854,7 @@
       "banxa": {
         "network": "INTR",
         "symbol": "INTR",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -868,7 +868,7 @@
       "banxa": {
         "network": "KAR",
         "symbol": "KAR",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -888,7 +888,7 @@
       "banxa": {
         "network": "KINT",
         "symbol": "KINT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       }
     },
@@ -922,7 +922,7 @@
       "banxa": {
         "network": "MNT",
         "symbol": "MNT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -936,7 +936,7 @@
       "banxa": {
         "network": "ETH",
         "symbol": "POL",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -950,7 +950,7 @@
       "banxa": {
         "network": "VARA",
         "symbol": "VARA",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -976,7 +976,7 @@
       "banxa": {
         "network": "BASE",
         "symbol": "USDC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "meld": {
@@ -1016,7 +1016,7 @@
       "banxa": {
         "network": "BSX",
         "symbol": "BSX",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1050,7 +1050,7 @@
       "banxa": {
         "network": "ACA",
         "symbol": "ACA",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1070,7 +1070,7 @@
       "banxa": {
         "network": "ASSETHUB",
         "symbol": "USDT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1090,7 +1090,7 @@
       "banxa": {
         "network": "ASSETHUB",
         "symbol": "USDC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1110,7 +1110,7 @@
       "banxa": {
         "network": "ZKSYNC2",
         "symbol": "ETH",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1124,7 +1124,7 @@
       "banxa": {
         "network": "ARB",
         "symbol": "USDT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": null
       },
       "meld": {
@@ -1178,7 +1178,7 @@
       "banxa": {
         "network": "BSC",
         "symbol": "DOT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1192,7 +1192,7 @@
       "banxa": {
         "network": "BSC",
         "symbol": "ETH",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1262,7 +1262,7 @@
       "banxa": {
         "network": "OPTIMISM",
         "symbol": "USDC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1276,7 +1276,7 @@
       "banxa": {
         "network": "POLYX",
         "symbol": "POLYX",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1322,7 +1322,7 @@
       "banxa": {
         "network": "ADA",
         "symbol": "ADA",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1390,7 +1390,7 @@
       "banxa": {
         "network": "TON",
         "symbol": "TON",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1424,7 +1424,7 @@
       "banxa": {
         "network": "BTC",
         "symbol": "BTC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       },
       "coinbase": {
@@ -1464,7 +1464,7 @@
       "banxa": {
         "network": "PEAQ-EVM",
         "symbol": "PEAQ",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1478,7 +1478,7 @@
       "banxa": {
         "network": "TON",
         "symbol": "USDT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1492,7 +1492,7 @@
       "banxa": {
         "network": "BNCPOLKA",
         "symbol": "USDT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1506,7 +1506,7 @@
       "banxa": {
         "network": "BNCPOLKA",
         "symbol": "DOT",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1520,7 +1520,7 @@
       "banxa": {
         "network": "S",
         "symbol": "S",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1534,7 +1534,7 @@
       "banxa": {
         "network": "MYTH",
         "symbol": "MYTH",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
@@ -1548,7 +1548,7 @@
       "banxa": {
         "network": "PEAQ-EVM",
         "symbol": "USDC",
-        "isSuspended": false,
+        "isSuspended": true,
         "supportSell": false
       }
     },
